@@ -1,0 +1,19 @@
+# Safety net: this is a docs-only showcase. Never publish implementation here.
+*.py
+*.pyc
+*.ipynb
+*.yaml
+*.yml
+*.json
+*.toml
+*.cfg
+*.lock
+src/
+accomplice_gauntlet/
+tests/
+examples/
+__pycache__/
+.venv/
+.env
+*.key
+*.pem
