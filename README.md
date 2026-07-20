@@ -2,6 +2,22 @@
 
 **A dual-agent system for product managers: one agent to widen an idea, one to stress-test it.**
 
+![Showcase](https://img.shields.io/badge/repo-showcase-blue)
+![Design](https://img.shields.io/badge/focus-architecture%20%26%20design-6f42c1)
+![Python](https://img.shields.io/badge/built%20with-Python-3776AB?logo=python&logoColor=white)
+![Offline-first](https://img.shields.io/badge/pipeline-offline--first-success)
+![Model backend](https://img.shields.io/badge/LLM-pluggable-orange)
+
+**At a glance**
+
+- 🤝 **Accomplice** widens a raw one-liner into a full product **Intent** (diverge)
+- 🥊 **Gauntlet** stress-tests that Intent across adversarial review lenses (converge)
+- 🧱 A **structural boundary** keeps the two apart — neither can do the other's job
+- 🧠 Both reason over a **federated, provenance-tracked PM Memory** layer
+- 📴 Runs **fully offline** with a pluggable model backend
+
+<sub>Jump to: [The problem](#the-problem) · [How it works](#how-it-works) · [Memory layer](#the-memory-layer-the-why) · [Why separation matters](#why-the-separation-matters) · [Status](#status)</sub>
+
 ![Accomplice & Gauntlet — pipeline overview](assets/hero.svg)
 
 > 🔒 **Showcase repository.** This repo presents the design, architecture, and
@@ -150,6 +166,14 @@ has a named move behind it.
 
 See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for a deeper walkthrough and
 [`docs/SAMPLE_SESSION.md`](docs/SAMPLE_SESSION.md) for an illustrative run.
+
+---
+
+## About
+
+Designed and built by **[Srikanth Jaligam](https://github.com/sjaligam-MS)** — a
+product manager who builds the tools he wishes existed. This showcase presents
+the design and behaviour of the system; the implementation is private.
 
 ---
 
