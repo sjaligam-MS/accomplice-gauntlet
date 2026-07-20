@@ -2,6 +2,8 @@
 
 **A dual-agent system for product managers: one agent to widen an idea, one to stress-test it.**
 
+![Accomplice & Gauntlet — pipeline overview](assets/hero.svg)
+
 > 🔒 **Showcase repository.** This repo presents the design, architecture, and
 > behaviour of the system. The implementation is kept in a private repository —
 > the code is **not** published here.

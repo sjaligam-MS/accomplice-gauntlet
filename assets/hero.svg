@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2ea043"/>
+      <stop offset="1" stop-color="#1a7f37"/>
+    </linearGradient>
+    <linearGradient id="gau" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5534b"/>
+      <stop offset="1" stop-color="#c93c37"/>
+    </linearGradient>
+    <linearGradient id="hard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#539bf5"/>
+      <stop offset="1" stop-color="#3d7fd6"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="560" fill="url(#bg)"/>
+
+  <!-- title -->
+  <text x="60" y="66" fill="#e6edf3" font-size="34" font-weight="700">Accomplice &amp; Gauntlet</text>
+  <text x="60" y="98" fill="#8b949e" font-size="18">Two agents for product managers — one widens an idea, one stress-tests it.</text>
+
+  <!-- Idea -->
+  <rect x="60" y="240" rx="10" width="150" height="80" fill="#21262d" stroke="#30363d"/>
+  <text x="135" y="275" fill="#e6edf3" font-size="16" font-weight="600" text-anchor="middle">PM idea</text>
+  <text x="135" y="298" fill="#8b949e" font-size="13" text-anchor="middle">one-liner</text>
+
+  <!-- Accomplice -->
+  <rect x="270" y="215" rx="14" width="230" height="130" fill="url(#acc)"/>
+  <text x="385" y="255" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">ACCOMPLICE</text>
+  <text x="385" y="281" fill="#eafbea" font-size="14" text-anchor="middle">diverge — creative partner</text>
+  <text x="385" y="308" fill="#eafbea" font-size="13" text-anchor="middle">reframe · widen · ground</text>
+  <text x="385" y="327" fill="#eafbea" font-size="13" text-anchor="middle">“what else could this be?”</text>
+
+  <!-- Intent -->
+  <rect x="560" y="240" rx="10" width="150" height="80" fill="#21262d" stroke="#30363d"/>
+  <text x="635" y="272" fill="#e6edf3" font-size="16" font-weight="600" text-anchor="middle">Intent</text>
+  <text x="635" y="294" fill="#8b949e" font-size="12" text-anchor="middle">constraints = [ ]</text>
+
+  <!-- Gauntlet -->
+  <rect x="770" y="215" rx="14" width="230" height="130" fill="url(#gau)"/>
+  <text x="885" y="255" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">GAUNTLET</text>
+  <text x="885" y="281" fill="#fdeceb" font-size="14" text-anchor="middle">converge — adversarial critic</text>
+  <text x="885" y="308" fill="#fdeceb" font-size="13" text-anchor="middle">findings · severity · verdict</text>
+  <text x="885" y="327" fill="#fdeceb" font-size="13" text-anchor="middle">“what’s wrong with this?”</text>
+
+  <!-- Hardener -->
+  <rect x="1050" y="240" rx="10" width="110" height="80" fill="url(#hard)"/>
+  <text x="1105" y="272" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">Spec</text>
+  <text x="1105" y="293" fill="#eaf2fe" font-size="12" text-anchor="middle">go / hold</text>
+  <text x="1105" y="309" fill="#eaf2fe" font-size="12" text-anchor="middle">/ no-go</text>
+
+  <!-- flow arrows -->
+  <line x1="212" y1="280" x2="264" y2="280" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="502" y1="280" x2="554" y2="280" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="712" y1="280" x2="764" y2="280" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="1002" y1="280" x2="1046" y2="280" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Memory layer -->
+  <rect x="270" y="410" rx="12" width="730" height="90" fill="#161b22" stroke="#30363d"/>
+  <text x="635" y="443" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">PM MEMORY — the “why”</text>
+  <text x="635" y="467" fill="#8b949e" font-size="13" text-anchor="middle">signals · history · precedent · telemetry — federated from many sources, provenance-tracked</text>
+  <text x="635" y="487" fill="#6e7681" font-size="12" text-anchor="middle">grounds both agents in evidence, not vibes</text>
+
+  <!-- memory feeds -->
+  <line x1="385" y1="410" x2="385" y2="349" stroke="#3b4048" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+  <line x1="885" y1="410" x2="885" y2="349" stroke="#3b4048" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+  <!-- boundary caption -->
+  <text x="635" y="150" fill="#6e7681" font-size="13" text-anchor="middle">A hard, structural boundary: the Accomplice can never raise a risk; the Gauntlet is the only side that can.</text>
+</svg>
